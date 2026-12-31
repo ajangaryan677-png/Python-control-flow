@@ -19,5 +19,5 @@ elif marks >= 50:
 else:
     grade = "F"
 
-print("Student:", Ajanga Ryan)
-print("Grade:", 85)
+print("Student:", student_name)
+print("Grade:", grade)
